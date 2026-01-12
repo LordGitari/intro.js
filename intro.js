@@ -1,5 +1,5 @@
 const user = {
-    name: "Raphael",
+    name: "Raphael Gitari",
     age: 19,
     favouriteProgrammingLanguage: "JavaScript"
 }
